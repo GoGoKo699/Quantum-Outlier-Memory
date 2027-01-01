@@ -1,0 +1,8 @@
+# The memory needed to locate one drifting outlier
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. For two shots and ten ports the unrestricted minimum is 20%. A receiver keeping only classical records must abstain at least 28% of the time. The general formula also handles nonorthogonal emissions. It allows joint operations within each shot.
+- science/memory.md develops the remaining proof. How a single memory boundary constrains every receiver.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
